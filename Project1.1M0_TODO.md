@@ -12,23 +12,23 @@ Establish foundation for Nikon microscope automation by understanding available 
 **Responsibility**: User (Lab Setup)
 
 ### Tasks
-- [ ] **Deploy Development Environment**
-  - [ ] Install Python 3.8+ on lab computer
-  - [ ] Set up virtual environment for microscope control
-  - [ ] Install basic development tools (git, code editor)
-  - [ ] Document lab computer specs (OS, CPU, RAM, available ports)
+- [x] **Deploy Development Environment**
+  - [x] Install Python 3.8+ on lab computer
+  - [x] Set up virtual environment for microscope control
+  - [x] Install basic development tools (git, code editor)
+  - [no need] Document lab computer specs (OS, CPU, RAM, available ports)
 
-- [ ] **Install Nikon Software/SDK**  
-  - [ ] Check if NIS-Elements is already installed
-  - [ ] Locate Nikon SDK documentation/installation files
-  - [ ] Install vendor-provided drivers for camera
-  - [ ] Test NIS-Elements basic functionality (if available)
+- [x] **Install Nikon Software/SDK**  
+  - [x] Check if NIS-Elements is already installed
+  - [x] Locate Nikon SDK documentation/installation files
+  - [x] Install vendor-provided drivers for camera
+  - [x] Test NIS-Elements basic functionality (if available)
 
-- [ ] **Basic Connectivity Test**
-  - [ ] Verify camera is recognized by system
-  - [ ] Test manual image capture through vendor software
-  - [ ] Document any error messages or connectivity issues
-  - [ ] Note current software versions and configurations
+- [x] **Basic Connectivity Test**
+  - [x] Verify camera is recognized by system
+  - [x] Test manual image capture through vendor software
+  - [x] Document any error messages or connectivity issues
+  - [x] Note current software versions and configurations
 
 ---
 
